@@ -1,9 +1,9 @@
 ## Register songs
-Before you start using Radio4U, you must register .nbs files to play.
-Place those music files under the following path:
+Before you start using Radio4U, you must register .nbs files to play.  
+Place those music files under the following path:  
 > plugins/Radio4U/songs
 
-And then, make use of the command below to register them.
+And then, make use of the command below to register them.  
 
 | Command | Description |
 | ------- | ----------- |
