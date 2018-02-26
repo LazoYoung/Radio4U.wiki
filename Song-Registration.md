@@ -1,5 +1,5 @@
 ## Change note
-Song registration has to be done manually until v1.0-pre
+Until v1.0-pre, Song registration is manually done with commands.  
 In future version, plugin will handle this procedure by itself.
 
 ## Register songs
