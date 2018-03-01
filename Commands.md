@@ -1,5 +1,5 @@
 # Command Types
-There are 3 types of commands available.
+There are 2 types of commands available.
 * ~~[**/song**](https://github.com/LazoYoung/Radio4U/wiki/Song-Registration) - Register nbs songs into the plugin.~~ (Until v1.0-pre)
 * [**/playlist**](https://github.com/LazoYoung/Radio4U/wiki/Managing-playlists) - Manage or play a playlist.
 * [**/radio**](https://github.com/LazoYoung/Radio4U/wiki/Playing-music-in-radio) - Play songs in a radio channel.
