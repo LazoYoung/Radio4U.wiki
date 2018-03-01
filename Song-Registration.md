@@ -1,13 +1,13 @@
 ## Change note
-Until v1.0-pre, Song registration is manually done with commands.  
-In future version, plugin will handle this procedure by itself.
+Until v1.0-pre, Song registration has been manually done with commands.
 
-## Register songs (until v1.0-pre)
+## Adding nbs songs into plugin
 Before you start using Radio4U, you must register .nbs files to play.  
 Place those music files under the following path:  
 > plugins/Radio4U/songs
 
-And then, make use of the command below to register them.  
+<br><br>
+_(**Until v1.0-pre**)_ And then, make use of the command below to register them.  
 
 | Command | Description |
 | ------- | ----------- |
