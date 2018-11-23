@@ -12,6 +12,7 @@ Then, this plugin will load those files automatically.
 
 <br><br>
 
+## Related commands
 | Command | Description |
 | ------- | ----------- |
 | `/radio4u reload` | Reload .nbs files in songs directory. |
