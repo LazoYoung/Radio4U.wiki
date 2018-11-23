@@ -1,9 +1,11 @@
+_This wiki is based on [Radio4U v1.1](https://github.com/LazoYoung/Radio4U/releases/tag/v1.1)_
+<br><br>
+
 # Command Types
 There are 2 types of commands available.
-* [**/playlist**](https://github.com/LazoYoung/Radio4U/wiki/Managing-playlists) - Manage or play a playlist.
-* [**/radio**](https://github.com/LazoYoung/Radio4U/wiki/Playing-music-in-radio) - Play songs in a radio channel.
-* ~~[**/song**](https://github.com/LazoYoung/Radio4U/wiki/Song-Registration) - Register nbs songs into the plugin.~~ _(**Until v1.0-pre**)_
-
+* [**/playlist**](https://github.com/LazoYoung/Radio4U/wiki/Playlist-commands) - Manage or play a playlist.
+* [**/radio**](https://github.com/LazoYoung/Radio4U/wiki/Radio-commands) - Play songs in a radio channel.
+<br>
 
 # Argument Syntax
 This wiki uses the following syntax to describe command arguments.  
