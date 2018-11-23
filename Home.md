@@ -9,4 +9,4 @@ Under construction..
 ## Commands and Permissions
 
 * [Commands List](https://github.com/LazoYoung/Radio4U/wiki/Commands)
-* Permissions are not ready. (Planned in v1.1.1)
+* Permissions are not available. (Planned in v1.1.1)
