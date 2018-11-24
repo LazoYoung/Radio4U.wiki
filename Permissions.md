@@ -1,4 +1,4 @@
-_This wiki is based on [Radio4U v1.1](https://github.com/LazoYoung/Radio4U/releases/tag/v1.1)_
+_This wiki is based on [Radio4U v1.1.1](https://github.com/LazoYoung/Radio4U/releases/tag/v1.1.1)_
 <br><br>
 
 ## Default permission nodes
