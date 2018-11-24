@@ -1,3 +1,6 @@
+_This wiki is based on [Radio4U v1.1](https://github.com/LazoYoung/Radio4U/releases/tag/v1.1)_
+<br><br>
+
 ## Default permission nodes
 - radio4u.playlist.use
 - radio4u.radio.control
